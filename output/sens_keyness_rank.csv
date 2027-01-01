@@ -1,0 +1,25 @@
+"check","year","term","rank"
+"Main (chi2)","2016","自治",8
+"Main (chi2)","2016","憲法",2
+"Main (chi2)","2020","觀光",5
+"Main (chi2)","2020","政權",1
+"Main (chi2)","2024","ai",1
+"Main (chi2)","2024","購屋",5
+"Likelihood ratio (G2)","2016","自治",8
+"Likelihood ratio (G2)","2016","憲法",2
+"Likelihood ratio (G2)","2020","觀光",5
+"Likelihood ratio (G2)","2020","政權",1
+"Likelihood ratio (G2)","2024","ai",1
+"Likelihood ratio (G2)","2024","購屋",6
+"Stopwords kept","2016","自治",13
+"Stopwords kept","2016","憲法",3
+"Stopwords kept","2020","觀光",5
+"Stopwords kept","2020","政權",1
+"Stopwords kept","2024","ai",1
+"Stopwords kept","2024","購屋",9
+"Compounds not joined","2016","自治",4
+"Compounds not joined","2016","憲法",3
+"Compounds not joined","2020","觀光",5
+"Compounds not joined","2020","政權",1
+"Compounds not joined","2024","ai",1
+"Compounds not joined","2024","購屋",9
